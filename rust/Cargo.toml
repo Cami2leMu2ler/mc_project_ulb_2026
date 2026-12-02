@@ -1,0 +1,13 @@
+[package]
+name = "MC_Project"
+version = "0.1.0"
+authors = ["C. Muller"]
+edition = "2021"
+
+[dependencies]
+rand = "0.10"
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1

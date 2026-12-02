@@ -1,0 +1,7 @@
+emin 1.0000000000000001e-05
+emax 20000000
+log_emin -5
+ppd 8000
+n 98409
+library JEFF-3.3
+columns E_eV,H_1_MT2_scat,H_1_MT102_abs,C_6_MT2_scat,B_5_MT2_scat,B_5_MT107_abs,Cd_113_MT2_scat,Cd_113_MT102_abs,Fe_26_MT2_scat,Fe_26_MT102_abs,Au_79_MT2_scat,Au_79_MT102_abs
